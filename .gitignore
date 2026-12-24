@@ -1,0 +1,51 @@
+# ===== 本仓库只放说明文件，不放源码 =====
+# CHEN-V 是闭源软件：源码、运行时、模型、安装包都不入库。
+# 这里只保留 README / LICENSE / 公告 / 图标这几个文本与图片文件。
+
+# ===== 运行时与依赖（体积巨大，通过 Release 发布）=====
+/runtime/
+/models/
+/vrt/
+/ffmpeg/
+/tools/
+
+# ===== 运行时生成的临时/缓存/输出 =====
+/work/
+/logs/
+*.log
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.spec
+
+# ===== 闭源：源码不入库 =====
+/app/
+/installer/
+/installer_py/
+
+# ===== 安装包产物（大体积，走 Release）=====
+*.exe
+*.msi
+*.zip
+*.7z
+
+# ===== 本地备份 =====
+/_backup/
+
+# ===== 个人隐私与收款码 =====
+/assets/support_alipay.jpg
+/assets/support_wechat.png
+/assets/join_group.jpg
+
+# ===== 系统/编辑器 =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+.workbuddy/
