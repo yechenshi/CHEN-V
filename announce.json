@@ -1,0 +1,22 @@
+{
+    "title": "CHEN-V 更新 1.5：先看画质，再批量处理",
+    "body": "CHEN-V 更新到 V1.5。\n\n画质引擎 2.0 提供七套预设和八项独立强度控制。添加视频后，打开「画质与预览」，选取一帧试渲染，拖动分割线对照原画，也可以放大到 400% 查看线条和纹理。SCUNet AI 修复按需开启。\n\n新版改进了动漫补帧节奏、切镜保护、静态检测及 HDR 基础属性保留。硬件解码、异步预取和 GMFSS 模型复用减少连续任务的等待。进度页可切换预览与日志，支持暂停、继续、仅重试失败项，以及整批成功后自动关机。\n\n本轮还修复了尾帧丢失、降帧慢放、裁剪音画偏差及空输出误报成功等问题，并加强了已有成品保护。\n\n更新后记得重启程序，祝使用愉快。",
+    "lang": {
+        "zh-CN": {
+            "title": "CHEN-V 更新 1.5：先看画质，再批量处理",
+            "body": "CHEN-V 更新到 V1.5。\n\n画质引擎 2.0 提供七套预设和八项独立强度控制。添加视频后，打开「画质与预览」，选取一帧试渲染，拖动分割线对照原画，也可以放大到 400% 查看线条和纹理。SCUNet AI 修复按需开启。\n\n新版改进了动漫补帧节奏、切镜保护、静态检测及 HDR 基础属性保留。硬件解码、异步预取和 GMFSS 模型复用减少连续任务的等待。进度页可切换预览与日志，支持暂停、继续、仅重试失败项，以及整批成功后自动关机。\n\n本轮还修复了尾帧丢失、降帧慢放、裁剪音画偏差及空输出误报成功等问题，并加强了已有成品保护。\n\n更新后记得重启程序，祝使用愉快。"
+        },
+        "zh-TW": {
+            "title": "CHEN-V 更新 1.5：先看畫質，再批次處理",
+            "body": "CHEN-V 更新到 V1.5。\n\n畫質引擎 2.0 提供七套預設和八項獨立強度控制。新增影片後，打開「畫質與預覽」，選取一幀試算繪，拖動分割線對照原畫，也可以放大到 400% 查看線條和紋理。SCUNet AI 修復按需開啟。\n\n新版改進了動漫補幀節奏、切鏡保護、靜態偵測及 HDR 基礎屬性保留。硬體解碼、非同步預取和 GMFSS 模型複用減少連續任務的等待。進度頁可切換預覽與日誌，支援暫停、繼續、僅重試失敗項，以及整批成功後自動關機。\n\n本輪還修復了尾幀遺失、降幀慢放、裁剪音畫偏差及空輸出誤報成功等問題，並加強了已有成品保護。\n\n更新後記得重啟程式，祝使用愉快。"
+        },
+        "en": {
+            "title": "CHEN-V 1.5: check the quality first, then batch",
+            "body": "CHEN-V is now V1.5.\n\nQuality Engine 2.0 ships seven presets and eight independently adjustable enhancements. After adding a video, open \"Quality & Preview\", pick a frame for a trial render, drag the split line to compare against the original, or zoom to 400% to inspect lines and texture. SCUNet AI repair is opt-in.\n\nThis release improves anime interpolation pacing, scene-cut protection, static detection and basic HDR attribute retention. Hardware decoding, async prefetch and GMFSS model reuse cut the wait between consecutive jobs. The progress page now switches between preview and log, and supports pause, resume, retry-failed-only, and shutdown after a fully successful batch.\n\nAlso fixed: lost final frames, slow-motion after frame-rate reduction, audio/video drift after trimming, and empty output being reported as success. Existing output files are now better protected.\n\nRestart the app after updating. Enjoy!"
+        },
+        "ja": {
+            "title": "CHEN-V 1.5：画質を確認してから一括処理",
+            "body": "CHEN-V が V1.5 になりました。\n\n画質エンジン 2.0 は 7 種類のプリセットと 8 項目の独立した強度調整を備えています。動画を追加したら「画質とプレビュー」を開き、1 フレームを選んで試レンダリングし、分割線をドラッグして元画像と比較できます。400% まで拡大して線やテクスチャを確認することもできます。SCUNet AI 修復は必要なときだけ有効にします。\n\n今回はアニメ補間のリズム、カット割り保護、静止検出、HDR の基本属性の保持を改善しました。ハードウェアデコード、非同期プリフェッチ、GMFSS モデルの再利用により、連続処理の待ち時間が短縮されます。進捗画面ではプレビューとログを切り替えられ、一時停止、再開、失敗項目のみ再試行、全件成功後の自動シャットダウンに対応しました。\n\n最終フレームの欠落、フレームレート降低時のスローモーション、トリミング後の音ズレ、空出力を成功と誤判定する問題も修正し、既存ファイルの保護も強化しました。\n\n更新後はプログラムを再起動してください。"
+        }
+    }
+}
